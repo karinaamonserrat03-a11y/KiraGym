@@ -12,7 +12,7 @@ const conexion = mysql.createPool({
     connectionLimit: 10,
     charset: 'utf8mb4',  
     ssl: process.env.DB_SSL === 'true'
-        ? { rejectUnauthorized: process.env.DB_SSL_STRICT !== 'false' }
+        ? { rejectUnauthorized: false }
         : undefined,
     dateStrings: true  
 });
