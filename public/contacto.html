@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | KiraGym</title>
+  <meta name="description" content="Contacta a KiraGym: formulario, teléfono, correo, dirección y horarios.">
+  <link rel="icon" href="img/logo.jpg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="img/logo.jpg" alt="" width="36" height="36"><span>Kira<span class="accent">Gym</span></span></a>
+      <nav class="nav" aria-label="Navegación principal">
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir o cerrar el menú">
+        <label for="nav-toggle" class="hamburger" aria-hidden="true"><span></span><span></span><span></span></label>
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="promociones.html">Promociones</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+          <li><a href="socios.html">Socios</a></li>
+        </ul>
+      </nav>
+      <input type="checkbox" id="modo-oscuro" class="theme-check" aria-label="Cambiar entre modo claro y modo oscuro">
+      <label for="modo-oscuro" class="theme-toggle" title="Cambiar tema claro/oscuro"><span aria-hidden="true" class="ico"></span><span class="sr-only">Cambiar tema</span></label>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero hero--small" aria-labelledby="titulo">
+      <div class="container">
+        <h1 id="titulo"><span class="accent">Contáctanos</span></h1>
+        <p>Agenda tu clase de prueba gratis o resuelve tus dudas. Respondemos en menos de 24 horas.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="formulario">
+      <div class="container layout">
+        <article>
+          <h2 id="formulario">Escríbenos</h2>
+          <p>Los campos marcados con <span class="req" style="color:var(--link)">*</span> son obligatorios.</p>
+
+          <form id="form-contacto" class="form" action="mailto:hola@kiragym.mx" method="post" enctype="text/plain">
+            <div>
+              <label for="nombre">Nombre completo <span class="req">*</span></label>
+              <input type="text" id="nombre" name="nombre" required minlength="3" maxlength="60" autocomplete="name" placeholder="Ej. Ana López">
+            </div>
+            <div>
+              <label for="correo">Correo electrónico <span class="req">*</span></label>
+              <input type="email" id="correo" name="correo" required autocomplete="email" placeholder="tucorreo@ejemplo.com">
+            </div>
+            <div>
+              <label for="telefono">Teléfono (10 dígitos)</label>
+              <input type="tel" id="telefono" name="telefono" pattern="[0-9]{10}" inputmode="numeric" maxlength="10" autocomplete="tel" placeholder="5512345678">
+              <p class="hint">Solo números, sin espacios ni guiones.</p>
+            </div>
+            <div>
+              <label for="interes">Me interesa <span class="req">*</span></label>
+              <select id="interes" name="interes" required>
+                <option value="">Selecciona una opción</option>
+                <option>Membresía mensual</option>
+                <option>Plan anual</option>
+                <option>Clases grupales</option>
+                <option>Entrenamiento personal</option>
+                <option>Clase de prueba gratis</option>
+              </select>
+            </div>
+            <div>
+              <label for="mensaje">Mensaje <span class="req">*</span></label>
+              <textarea id="mensaje" name="mensaje" required minlength="10" maxlength="500" placeholder="Cuéntanos en qué podemos ayudarte"></textarea>
+            </div>
+            <div class="check">
+              <input type="checkbox" id="privacidad" name="privacidad" required>
+              <label for="privacidad">Acepto el aviso de privacidad y que me contacten. <span class="req">*</span></label>
+            </div>
+            <button class="btn btn--primary" type="submit">Enviar mensaje</button>
+          </form>
+        </article>
+
+        <aside class="aside-box" aria-labelledby="datos">
+          <h2 id="datos">Datos de contacto</h2>
+          <ul class="contact-list">
+            <li>📍 Av. Insurgentes Sur 1234, Col. Del Valle, Ciudad de México</li>
+            <li>📞 <a href="tel:+525512345678">55 1234 5678</a></li>
+            <li>✉️ <a href="mailto:hola@kiragym.mx">hola@kiragym.mx</a></li>
+          </ul>
+          <h3 style="margin-top:1.4rem">Horarios</h3>
+          <table class="schedule">
+            <tbody>
+              <tr><th scope="row">Lun – Vie</th><td>5:00 – 23:00</td></tr>
+              <tr><th scope="row">Sábado</th><td>7:00 – 20:00</td></tr>
+              <tr><th scope="row">Domingo</th><td>8:00 – 15:00</td></tr>
+            </tbody>
+          </table>
+          
+          <div class="map-box" style="padding: 0; overflow: hidden;">
+            <iframe 
+              title="Ubicación de KiraGym en el mapa"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.833534579932!2d-99.16869!3d19.3845!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDI3JzA0LjIiTiA5OcKwMTAnMDcuMyJX!5e0!3m2!1ses!2smx!4v1620000000000!5m2!1ses!2smx" 
+              width="100%" 
+              height="240" 
+              style="border:0; display:block;" 
+              allowfullscreen="" 
+              loading="lazy">
+            </iframe>
+          </div>
+          
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section aria-labelledby="f1"><h2 id="f1">Kira Gym</h2><p>Entrena fuerte, vive mejor.</p></section>
+    
+      <section aria-labelledby="f3"><h2 id="f3">Contacto</h2>
+        <ul><li>📍 Av. Insurgentes Sur 1234, CDMX</li><li>📞 <a href="tel:+525512345678">55 1234 5678</a></li><li>✉️ <a href="mailto:hola@kiragym.mx">hola@kiragym.mx</a></li></ul>
+      </section>
+    </div>
+    <p class="copy">© 2026 KiraGym. Proyecto académico con fines educativos.</p>
+  </footer>
+</body>
+</html>
